@@ -1,0 +1,20 @@
+# Binaries
+/bin/
+/dist/
+
+# Go
+*.test
+*.out
+/vendor/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
