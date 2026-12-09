@@ -10,7 +10,7 @@ test-verbose:
 	go test ./... -v
 
 build:
-	go buil ./... -v
+	go build ./...
 
 fmt:
 	gofmt -w .
