@@ -50,7 +50,7 @@ func TestEventsHandler(t *testing.T) {
 
 			rec := httptest.NewRecorder()
 			EventsHandler(rec, req)
-			
+
 			if rec.Code != tt.wantStatus {
 				t.Errorf("got status %d, want %d", rec.Code, tt.wantStatus)
 				return
