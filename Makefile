@@ -18,4 +18,13 @@ fmt:
 vet:
 	go vet ./...
 
+db-start:
+	sudo service postgresql start
+
+db-status:
+	sudo service postgresql status
+
+db-stop:
+	sudo service postgresql stop
+
 check: fmt vet test
